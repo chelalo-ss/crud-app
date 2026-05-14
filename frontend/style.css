@@ -1,0 +1,352 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0b3d91, #0f9d58);
+
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 30px;
+
+  transition: 0.3s;
+}
+
+.container {
+  width: 100%;
+  max-width: 850px;
+}
+
+/* HEADER */
+
+.header {
+  background: white;
+
+  padding: 25px;
+
+  border-radius: 18px;
+
+  margin-bottom: 25px;
+
+  display: flex;
+  align-items: center;
+  gap: 20px;
+
+  box-shadow: 0px 10px 25px rgba(0,0,0,0.15);
+}
+
+.logo {
+  width: 80px;
+  height: 80px;
+
+  background: linear-gradient(135deg, #0b3d91, #0f9d58);
+
+  border-radius: 50%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo i {
+  color: white;
+  font-size: 35px;
+}
+
+.header h1 {
+  color: #0b3d91;
+  margin-bottom: 5px;
+}
+
+.header p {
+  color: #666;
+}
+
+/* TOP ACTIONS */
+
+.top-actions {
+  display: flex;
+  gap: 15px;
+
+  margin-bottom: 20px;
+}
+
+#search {
+  flex: 1;
+}
+
+#darkModeBtn {
+  background: #222;
+
+  color: white;
+
+  border: none;
+
+  padding: 12px 18px;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+#darkModeBtn:hover {
+  background: #000;
+}
+
+/* TARJETAS */
+
+.form-card,
+.users-card {
+  background: white;
+
+  padding: 25px;
+
+  border-radius: 18px;
+
+  margin-bottom: 25px;
+
+  box-shadow: 0px 10px 25px rgba(0,0,0,0.15);
+
+  animation: fadeIn 0.5s ease;
+}
+
+h2 {
+  color: #0b3d91;
+
+  margin-bottom: 20px;
+}
+
+h2 i {
+  margin-right: 8px;
+  color: #0f9d58;
+}
+
+/* FORM */
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input {
+  padding: 14px;
+
+  border-radius: 10px;
+
+  border: 2px solid #ddd;
+
+  font-size: 16px;
+
+  transition: 0.3s;
+}
+
+input:focus {
+  outline: none;
+
+  border-color: #0f9d58;
+
+  box-shadow: 0px 0px 8px rgba(15,157,88,0.3);
+}
+
+/* BOTÓN PRINCIPAL */
+
+#saveBtn {
+  background: linear-gradient(135deg, #0b3d91, #0f9d58);
+
+  color: white;
+
+  border: none;
+
+  padding: 14px;
+
+  border-radius: 10px;
+
+  font-size: 16px;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+#saveBtn:hover {
+  transform: translateY(-2px);
+
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+}
+
+/* LISTA */
+
+ul {
+  list-style: none;
+}
+
+li {
+  background: #f7f9fc;
+
+  margin-bottom: 15px;
+
+  padding: 18px;
+
+  border-left: 6px solid #0b3d91;
+
+  border-radius: 12px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  transition: 0.3s;
+}
+
+li:hover {
+  transform: scale(1.01);
+
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+}
+
+.user-info strong {
+  color: #0b3d91;
+
+  font-size: 18px;
+}
+
+.user-info span {
+  color: #666;
+
+  display: block;
+
+  margin-top: 5px;
+}
+
+/* BOTONES */
+
+.buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.edit-btn {
+  background: #0f9d58;
+
+  color: white;
+
+  border: none;
+
+  padding: 10px 14px;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.edit-btn:hover {
+  background: #0b7d46;
+}
+
+.delete-btn {
+  background: #e53935;
+
+  color: white;
+
+  border: none;
+
+  padding: 10px 14px;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.delete-btn:hover {
+  background: #c62828;
+}
+
+/* DARK MODE */
+
+.dark-mode body {
+  background: #121212;
+}
+
+.dark-mode .header,
+.dark-mode .form-card,
+.dark-mode .users-card {
+  background: #1e1e1e;
+}
+
+.dark-mode h1,
+.dark-mode h2,
+.dark-mode .user-info strong {
+  color: #4fc3f7;
+}
+
+.dark-mode p,
+.dark-mode span {
+  color: #ddd;
+}
+
+.dark-mode input {
+  background: #2c2c2c;
+
+  color: white;
+
+  border: 2px solid #444;
+}
+
+.dark-mode li {
+  background: #2a2a2a;
+
+  border-left: 6px solid #4fc3f7;
+}
+
+/* ANIMACIÓN */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+
+  .header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .top-actions {
+    flex-direction: column;
+  }
+
+  li {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .buttons {
+    width: 100%;
+    justify-content: flex-end;
+  }
+}
